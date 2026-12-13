@@ -1,5 +1,7 @@
 # AppTecnico
 
+**Italiano** · [English](README.en.md)
+
 **Agenda, clienti e impianti. Tutto a portata di mano durante un intervento.**
 
 AppTecnico è un’app Android per chi fa manutenzione e assistenza su caldaie e impianti. Apri l’agenda per vedere i prossimi appuntamenti, poi ritrova indirizzo, recapito, modello e matricola senza sfogliare la distinta cartacea.

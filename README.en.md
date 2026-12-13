@@ -8,6 +8,10 @@ AppTecnico is an Android app for technicians who service and maintain boilers an
 
 **[Download the Android APK](https://github.com/dona70778-prog/AppTecnico/releases/latest)** · [Installation and updates](#installation-and-updates)
 
+**[Open AppTecnico web on iPhone](https://dona70778-prog.github.io/AppTecnico/iphone/)** · In Safari: **Share → Add to Home Screen**.
+
+Web trial: schedule, customer and equipment records, search, and encrypted backups. It starts with an empty archive, stores it on the device, and does not sync with Android. Use mock data for testing; OCR and Android archive import are not included.
+
 ## A look inside the app
 
 | Compact schedule | Equipment record | Service modules |

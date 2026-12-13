@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153a38"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>AppTecnico · iPhone</title><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png"><link rel="stylesheet" href="./app.css"><script defer src="./app.js"></script></head>
+<body><header><img src="./icon-180.png" alt="" width="42" height="42"><div><b>AppTecnico</b><small>WEB · IPHONE</small></div><button id="lock" type="button" class="secondary" hidden>Blocca</button></header>
+<main><p id="offline" role="status">Connessione necessaria al primo avvio.</p>
+<section id="gate" class="card"><h1 id="gate-title">Archivio locale</h1><p id="gate-help">L’archivio è separato da quello Android. Usa una frase segreta che non usi altrove: non possiamo recuperarla.</p>
+<form id="unlock"><label for="phrase">Frase segreta</label><input id="phrase" type="password" minlength="12" maxlength="160" required autocomplete="off"><button type="submit" id="unlock-label">Crea archivio</button></form>
+<p class="small">Questa edizione non sincronizza schede e non include OCR, fotocamera o importazione dei file Android. Per le prove usa solo dati fittizi.</p>
+<details><summary>Ripristina da backup web cifrato</summary>
+<form id="restore"><label for="backup">File di backup AppTecnico web</label><input id="backup" type="file" accept=".json,application/json" required><label for="backup-phrase">Frase segreta del backup</label><input id="backup-phrase" type="password" minlength="12" maxlength="160" required autocomplete="off"><label class="check" id="replace-line" hidden><input id="replace" type="checkbox"> Sostituisci tutto l’archivio locale.</label><button type="submit">Verifica e ripristina</button></form>
+</details></section>
+<p id="message" role="status" aria-live="polite"></p>
+<div id="workspace" hidden><nav aria-label="Sezioni dell’archivio" class="tabs"><button class="secondary" type="button" id="clients-tab" aria-pressed="true">Clienti</button><button class="secondary" type="button" id="agenda-tab" aria-pressed="false">Agenda</button><button class="secondary" type="button" id="export">Esporta backup</button></nav>
+<section id="clients" class="card"><h1>Clienti</h1><label for="search">Cerca per nome, indirizzo o matricola</label><input id="search" type="search" autocomplete="off"><ul id="client-list"></ul><details id="client-edit"><summary id="client-title">Nuovo cliente</summary>
+<form id="client-form"><label>Nome e cognome <input name="name" required maxlength="120" autocomplete="off"></label><label>Indirizzo <input name="address" maxlength="180" autocomplete="off"></label><label>Telefono <input name="phone" type="tel" maxlength="35" autocomplete="off"></label><label>Modello <input name="model" maxlength="120" autocomplete="off"></label><label>Matricola <input name="serial" maxlength="100" autocomplete="off"></label><button type="submit">Salva scheda</button><button type="button" id="client-cancel" class="secondary">Annulla</button></form>
+</details></section>
+<section id="agenda" class="card" hidden><h1>Agenda</h1><ul id="visit-list"></ul><details id="visit-edit"><summary id="visit-title">Nuovo intervento</summary>
+<form id="visit-form"><label>Cliente <select name="client" required></select></label><div class="date-row"><label>Data <input name="date" type="date" required></label><label>Ora <input name="time" type="time"></label></div><label>Note <textarea name="notes" rows="3" maxlength="700"></textarea></label><button type="submit">Salva intervento</button><button type="button" id="visit-cancel" class="secondary">Annulla</button></form>
+</details></section></div>
+<section class="instructions"><h2>Su iPhone</h2><p>In Safari: <b>Condividi → Aggiungi alla schermata Home</b>. Se disponibile, lascia attivo “Apri come app web”. Conserva un backup cifrato prima di cambiare telefono o cancellare i dati di Safari.</p><p>Questa versione web non invia schede o foto. I dati cifrati restano nel browser; non c’è un account o un servizio di recupero. Per archivi di lavoro con dati reali, usa solo un’origine web dedicata e sotto il tuo controllo.</p></section>
+</main></body></html>

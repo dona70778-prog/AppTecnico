@@ -8,6 +8,10 @@ AppTecnico è un’app Android per chi fa manutenzione e assistenza su caldaie e
 
 **[Scarica l’APK per Android](https://github.com/dona70778-prog/AppTecnico/releases/latest)** · [Come installare e aggiornare](#installazione-e-aggiornamenti)
 
+**[Apri AppTecnico web su iPhone](https://dona70778-prog.github.io/AppTecnico/iphone/)** · In Safari: **Condividi → Aggiungi alla schermata Home**.
+
+Versione web di prova: agenda, schede clienti e impianti, ricerca e backup cifrato. Parte con un archivio vuoto, resta sul dispositivo e non si sincronizza con Android. Usa dati fittizi per il collaudo; non comprende scansione OCR o importazione dell'archivio Android.
+
 ## Dentro l’app
 
 | Agenda compatta | Scheda impianto | Moduli tecnici |
